@@ -1,0 +1,37 @@
+.hero {
+  width: 100%;
+  height: 100vh;
+  min-height: 640px;
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  position: relative;
+}
+
+.hero__overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.12);
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+  .hero {
+    background-position: center bottom;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hero {
+    height: calc(100vh - var(--navbar-height-mobile));
+    min-height: 0;
+    background-position: center center;
+    background-attachment: scroll;
+  }
+
+  .hero__overlay {
+    background: rgba(0, 0, 0, 0.08);
+  }
+}
